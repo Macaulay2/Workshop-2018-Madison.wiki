@@ -1,5 +1,7 @@
 **Project Description:** In 2016, Mark Walker proved the weak Buchsbaum-Eisenbud-Horrocks Conjecture by incorporating Adams operations on chain complexes [1]. This proof underscored the significance of allowing functorial operations on chain complexes, and it led to the development of the Macaulay2 package ChainComplexOperations by David Eisenbud, which implemented functions for computing the second exterior and symmetric powers of chain complexes. This project will significantly expand this line of thinking by allowing one to apply Schur functors to a chain complex. Beyond the connection with Walker's groundbreaking work, these operations are fundamental in homological commutative algebra. This will further strengthen Macaulay2's already impressive computational tools in homological commutative aglebra. 
 
+**Project Goals:**
+
 **Project Group:**
 * Steven Sam (Leader)
 
