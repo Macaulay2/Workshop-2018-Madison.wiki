@@ -105,13 +105,15 @@ All events other than the colloquium and barbecue will take place on the 9th flo
   </table>
 
 
-### Presentation Speakers
+### Presentation Information
 
 * April 14th (Short Talks)
 
 * April 15th (Lightning talks)
 
 * April 15th (Colloquium)
+** Free complexes on smooth toric varieties
+**Free resolutions have been a key part of using homological algebra to compute and characterize geometric invariants over projective space. Over more general smooth toric varieties, this is not the case. We will discuss the another family of complexes, called virtual resolutions, which appear to play the role of free resolutions in this setting. This is joint work with Daniel Erman and Gregory G. Smith. 
 
 * April 16th (Lightning talks)
 
