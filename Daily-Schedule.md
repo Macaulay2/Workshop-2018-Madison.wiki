@@ -107,8 +107,11 @@ All events other than the colloquium and barbecue will take place on the 9th flo
 
 ### Presentation Speakers
 
+* April 14th (Short Talks)
+
 * April 15th (Lightning talks)
 
+* April 15th (Colloquium)
 
 * April 16th (Lightning talks)
 
