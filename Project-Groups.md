@@ -1,0 +1,28 @@
+Welcome to the projects page. Below is a rough division of topics for the workshop with those who expressed interest listed. Initial leaders have been identified and the expectation is that prior to the workshop, or durning the first session, groups will scope out the work for the workshop and larger groups should split into smaller, more focused groups. Also, please make a wiki page for each group to track work accomplished. This helps us plan for future workshops, and helps you track what needs to be done.  
+
+### Schur Functors of Complexes
+* Steven Sam (leader)
+
+
+### Random Monomial Ideals
+* Lily Silverstein (Leader)
+* Dane Wilburne (Leader)
+* Jay Yang (Leader)
+
+### Computing with FI-modules
+* John Wiltshire-Gordon (Leader)
+
+### Points Package
+* Fred (Leader)
+
+### Virtual Resolutions
+* Christine Berkesch Zamaere (Leader)
+
+### Arithmetic Connections
+* Daniel Erman (Leader)
+* Wanlin Li (Leader)
+
+### Applied Mathematics
+* Daniel Erman (Leader)
+* Polly Yu (Leader)
+* Alisha Zachariah (Leader) 
