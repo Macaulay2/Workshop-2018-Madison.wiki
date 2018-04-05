@@ -107,30 +107,9 @@ All events other than the colloquium and barbecue will take place on the 9th flo
 
 === Presentation Speakers ===
 
-* Thursday AM (Lightning talks)
-    + Juliette Bruce
-    + Mahrud Sayrafi
-    + Jeff Sommars
-    + Michael Perlman
-    + Whitney Liske
-    + Zhangchi Chen
-    + Josh Pollitz
-    + Eloísa Grifo
+* April 15th (Lightning talks)
 
-* Thursday PM
-    + Amelia Taylor (20 min Git merging)
-    + Mike Loper (LT)
-    + Mahrud Sayrafi (M2)
-    
-* Friday AM
-    + Ben Drabkin (LT)
-    + Chris Eur (LT)
-    + Justin Chen (LT)
-    + Ilir Dema (LT)
-    + Branden Stone (LT)
 
-* Friday PM
-    + Symbolic Powers (M2) (Eloísa on behalf of the team)
-    + SpaceCurves (M2) (Mengyuan on behalf of the team)
-    + Parallel Monodromy (M2) (Nathan on behalf of the team)
-    + F-singularities (M2) (Daniel and Pedro on behalf of the team)
+* April 16th (Lightning talks)
+
+   
