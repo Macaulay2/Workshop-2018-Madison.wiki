@@ -105,7 +105,7 @@ All events other than the colloquium and barbecue will take place on the 9th flo
   </table>
 
 
-=== Presentation Speakers ===
+### Presentation Speakers
 
 * April 15th (Lightning talks)
 
