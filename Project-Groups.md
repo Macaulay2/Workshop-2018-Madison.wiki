@@ -18,7 +18,7 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 ### Virtual Resolutions
 * Christine Berkesch Zamaere (Leader)
 
-### Arithmetic Connections
+### Algebraic Kakeya Problems
 * Daniel Erman (Leader)
 * Wanlin Li (Leader)
 
