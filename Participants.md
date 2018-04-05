@@ -40,11 +40,11 @@
 * Mike Stillman
 * Dave Swinarski
 * Dane Wilburne
+* John Wiltshire-Gordon
 * Jay Yang
 * Polly Yu
 * Alisha Zachariah
 * Jake Zoromski
-
 
 
 
