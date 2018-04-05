@@ -22,7 +22,7 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 * Daniel Erman (Leader)
 * Wanlin Li (Leader)
 
-### Applied Mathematics
+### [Applied Mathematics](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Applied-Mathematics)
 * Daniel Erman (Leader)
 * Polly Yu (Leader)
 * Alisha Zachariah (Leader) 
