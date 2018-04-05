@@ -2,7 +2,7 @@
 2. Get git: [https://git-scm.com/downloads](https://git-scm.com/downloads)
 3. Helpful steps for setting up git on your computer (strongly encouraged!): [https://help.github.com/articles/set-up-git/](https://help.github.com/articles/set-up-git/
 )
-4. Clone the workshop master repo git clone https://github.com/Macaulay2/Workshop-2017-Berkeley.git
+4. Clone the workshop master repo git clone https://github.com/Macaulay2/Workshop-2018-Madison.git
 
 Much of what is below is also presented in this power point document: 
 [Git powerpoint](https://github.com/Macaulay2/Workshop-2017-Berkeley/wiki/GitHubPresentation.pptx)
