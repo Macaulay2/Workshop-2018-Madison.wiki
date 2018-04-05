@@ -1,0 +1,1 @@
+[Participants](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Participants)
