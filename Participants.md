@@ -29,6 +29,7 @@
 * Jared Painter
 * Peter Patzt
 * Dylan Peifer
+* Mike Perlman
 * Claudiu Raicu
 * Eric Ramos
 * Steven Sam
@@ -45,7 +46,6 @@
 * Polly Yu
 * Alisha Zachariah
 * Jake Zoromski
-
 
 
 
