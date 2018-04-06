@@ -2,12 +2,19 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 
 ### [Schur Functors of Complexes](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Schur-Functors-of-Complexes)
 * Steven Sam (leader)
-
+* Michael Brown
+* Bobby Laudone
+* Mike Perlman
+* Claudiu Raicu
+* Joao Santos
 
 ### [Random Monomial Ideals](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Random-Monomial-Ideals)
 * Lily Silverstein (Leader)
 * Dane Wilburne (Leader)
 * Jay Yang (Leader)
+* Louis Brown
+* Dan Corey
+* Tommy Giardina
 
 ### [Computing with FI-modules](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Computing-with-FI-modules)
 * John Wiltshire-Gordon (Leader)
@@ -19,6 +26,11 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 
 ### [Points Package](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Points-Package)
 * Fred (Leader)
+* Taylor Ball
+* Aida Maraj
+* Nurul
+* Jonathan O'Rourke
+* Joseph Skelton
 
 ### [Virtual Resolutions](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Virtual-Resolutions)
 * Christine Berkesch Zamaere (Leader)
@@ -33,7 +45,10 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 * Brandon Boggess
 * Justin Chen
 
-### [Applied Mathematics](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Applied-Mathematics)
-* Daniel Erman (Leader)
-* Polly Yu (Leader)
-* Alisha Zachariah (Leader) 
+### [Parametric Grobner Bases](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Parametric-Grobner-Bases)
+* Dave Swinarski (Leader)
+* Thomas Baath
+* Wendy Cheng
+* Amy Huang
+* Dylan Peifer
+
