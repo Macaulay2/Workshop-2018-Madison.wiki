@@ -6,6 +6,9 @@
 * Lily Silverstein (Leader)
 * Dane Wilburne (Leader)
 * Jay Yang (Leader)
+* Louis Brown
+* Dan Corey
+* Tommy Giardina
 
 **References:**
 1. Jesús A. De Loera, Sonja Petrovíc, Lily Silverstein, Despina Stasi, and Dane Wilburne, Random Monomial Ideals. [arXiv:1701.07130](https://arxiv.org/abs/1701.07130).
