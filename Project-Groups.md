@@ -11,12 +11,18 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 
 ### [Computing with FI-modules](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Computing-with-FI-modules)
 * John Wiltshire-Gordon (Leader)
+* Nathan Fieldsteel
+* Megan Maguire
+* Matt Mastroeni
+* Peter Patzt
+* Eric Ramos
 
 ### [Points Package](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Points-Package)
 * Fred (Leader)
 
 ### [Virtual Resolutions](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Virtual-Resolutions)
 * Christine Berkesch Zamaere (Leader)
+* Ayah Almousa
 * Juliette Bruce
 * David Eisenbud
 * Mike Looper
