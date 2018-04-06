@@ -4,5 +4,10 @@
 
 **Project Group:**
 * Fred (Leader)
+* Taylor Ball
+* Aida Maraj
+* Nurul
+* Jonathan O'Rourke
+* Joseph Skelton
 
 **References:**
