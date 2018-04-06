@@ -2,6 +2,11 @@
 
 **Project Group:**
 * John Wiltshire-Gordon (Leader)
+* Nathan Fieldsteel
+* Megan Maguire
+* Matt Mastroeni
+* Peter Patzt
+* Eric Ramos
 
 **References:**
 1. Thomas Church and Jordan S. Ellenberg, Homology of FI-modules, Geom. Topol. 21 (2017), no. 4, 2373–2418. MR3654111 [doi:10.2140/gt.2017.21.2373](https://projecteuclid.org/euclid.gt/1508437644).
