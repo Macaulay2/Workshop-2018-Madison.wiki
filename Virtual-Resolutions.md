@@ -4,6 +4,10 @@
 
 **Project Group:**
 * Christine Berkesch Zamaere (Leader)
+* Ayah Almousa
+* Juliette Bruce
+* David Eisenbud
+* Mike Looper
 
 **References:**
 1. Christine Berkesch Zamaere, Daniel Erman, and Gregory G. Smith, Virtual Resolutions for a Product of Projective Spaces. [arXiv:1703.07631](https://arxiv.org/abs/1703.07631).
