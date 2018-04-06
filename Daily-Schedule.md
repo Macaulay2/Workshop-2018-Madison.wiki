@@ -108,11 +108,14 @@ All events other than the colloquium and barbecue will take place on the 9th flo
 ### Presentation Information
 
 * April 14th (Short Talks)
+
      + Speaker: John Wiltshire-Gordon
      + Title: Automatic Functoriality
-     + Abstract:The best constructions in algebra are functorial.  As a basic example, suppose you have code that computes the kernel and cokernel of a map.  This is great as long as you want individual kernels and cokernels.  However, if you have a commuting square of modules, then the two vertical maps induce maps on the kernels and cokernels of the horizontal maps.  So you need to implement commuting squares, and then compute the induced maps on ker and coker.  But then you realize: a map of commuting squares (a commuting cube) gives rise to a commuting square of kernels! ---and then to a map on cokernels, perhaps, and finally to a single kernel---and therefore you need commuting cubes as well... 
+     + Abstract: The best constructions in algebra are functorial.  As a basic example, suppose you have code that computes the kernel and cokernel of a map.  This is great as long as you want individual kernels and cokernels.  However, if you have a commuting square of modules, then the two vertical maps induce maps on the kernels and cokernels of the horizontal maps.  So you need to implement commuting squares, and then compute the induced maps on ker and coker.  But then you realize: a map of commuting squares (a commuting cube) gives rise to a commuting square of kernels! ---and then to a map on cokernels, perhaps, and finally to a single kernel---and therefore you need commuting cubes as well... In this talk, we explain a way to avoid this problem, making constructions automatically functorial using matrices over a category.
 
-In this talk, we explain a way to avoid this problem, making constructions automatically functorial using matrices over a category.
+     + Speaker: 
+     + Title:
+     + Abstract:
 
 * April 15th (Lightning talks)
 
