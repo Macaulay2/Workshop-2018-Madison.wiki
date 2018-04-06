@@ -4,6 +4,11 @@
 
 **Project Group:**
 * Steven Sam (Leader)
+* Michael Brown
+* Bobby Laudone
+* Mike Perlman
+* Claudiu Raicu
+* Joao Santos
 
 **References:**
 1. Mark Walker, Total Betti numbers of modules of finite projective dimension, Ann. of Math. (2) 186 (2017), no. 2, 641-646. MR3702675 [doi:10.4007/annals.2017.186.2.6](http://annals.math.princeton.edu/2017/186-2/p06)
