@@ -17,10 +17,15 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 
 ### [Virtual Resolutions](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Virtual-Resolutions)
 * Christine Berkesch Zamaere (Leader)
+* Juliette Bruce
+* David Eisenbud
+* Mike Looper
 
 ### [Algebraic Kakeya Problems](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Algebraic-Kakeya-Problems)
 * Daniel Erman (Leader)
 * Wanlin Li (Leader)
+* Brandon Boggess
+* Justin Chen
 
 ### [Applied Mathematics](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Applied-Mathematics)
 * Daniel Erman (Leader)
