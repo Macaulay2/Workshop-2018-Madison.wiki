@@ -3,9 +3,10 @@
 **Project Goals:**
 
 **Project Group:**
-* Daniel Erman (Leader)
-* Wanlin Li (Leader)
-* Brandon Boggess
-* Justin Chen
+* Dave Swinarski (Leader)
+* Thomas Baath
+* Wendy Cheng
+* Amy Huang
+* Dylan Peifer
 
 **References:**
