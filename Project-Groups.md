@@ -3,6 +3,7 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 ### [Schur Functors of Complexes](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Schur-Functors-of-Complexes)
 * Steven Sam (leader)
 * Michael Brown
+* Moisés Herradón Cueto
 * Bobby Laudone
 * Mike Perlman
 * Claudiu Raicu
@@ -51,4 +52,3 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 * Wendy Cheng
 * Amy Huang
 * Dylan Peifer
-
