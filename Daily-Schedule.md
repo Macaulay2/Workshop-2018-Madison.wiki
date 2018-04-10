@@ -98,8 +98,8 @@ All events other than the colloquium and barbecue will take place on the 9th flo
       <tr class="text-center">
       	<td>6:00 +</td>
       	<td></td>
-      	<td></td>
         <td>BBQ @ Daniel's</td>
+      	<td></td>
       </tr>
     </tbody>
   </table>
