@@ -13,8 +13,8 @@
 * David Eisenbud
 * Daniel Erman
 * Nathan Fieldsteel
-* Fred
 * Derek Francour
+* Federico Galetto
 * Daniel R. Grayson
 * Tommy Giardina
 * Amy Huang
@@ -46,7 +46,6 @@
 * Polly Yu
 * Alisha Zachariah
 * Jake Zoromski
-
 
 
 
