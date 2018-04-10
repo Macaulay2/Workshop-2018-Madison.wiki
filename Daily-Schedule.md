@@ -81,8 +81,8 @@ All events other than the colloquium and barbecue will take place on the 9th flo
       <tr>
       	<td>4:00-4:30</td>
       	<td rowspan="2">Short Talks</td>
+        <td rowspan="2">Panel on Computation</td>
       	<td rowspan="2">Colloquium</td>
-      	<td rowspan="2">Panel on Computation</td>
       </tr>
       <tr class="text-center">
       	<td>4:30-5:00</td>
