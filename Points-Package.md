@@ -3,7 +3,7 @@
 **Project Goals:**
 
 **Project Group:**
-* Fred (Leader)
+* Federico Galetto (Leader)
 * Taylor Ball
 * Aida Maraj
 * Nurul
