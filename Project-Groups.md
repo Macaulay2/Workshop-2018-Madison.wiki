@@ -21,6 +21,7 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 * John Wiltshire-Gordon (Leader)
 * Nathan Fieldsteel
 * Megan Maguire
+* Aida Maraj
 * Matt Mastroeni
 * Peter Patzt
 * Eric Ramos
@@ -28,9 +29,9 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 ### [Points Package](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Points-Package)
 * Federico Galetto (Leader)
 * Taylor Ball
-* Aida Maraj
 * Nurul
 * Jonathan O'Rourke
+* Jared Painter
 * Joseph Skelton
 
 ### [Virtual Resolutions](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Virtual-Resolutions)
