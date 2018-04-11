@@ -5,9 +5,9 @@
 **Project Group:**
 * Federico Galetto (Leader)
 * Taylor Ball
-* Aida Maraj
 * Nurul
 * Jonathan O'Rourke
+* Jared Painter
 * Joseph Skelton
 
 **References:**
