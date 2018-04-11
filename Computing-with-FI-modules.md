@@ -4,6 +4,7 @@
 * John Wiltshire-Gordon (Leader)
 * Nathan Fieldsteel
 * Megan Maguire
+* Aida Maraj
 * Matt Mastroeni
 * Peter Patzt
 * Eric Ramos
