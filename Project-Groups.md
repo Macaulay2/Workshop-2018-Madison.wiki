@@ -29,7 +29,7 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 ### [Points Package](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Points-Package)
 * Federico Galetto (Leader)
 * Taylor Ball
-* Nurul
+* Nurul Wahyuni
 * Jonathan O'Rourke
 * Jared Painter
 * Joseph Skelton
