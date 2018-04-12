@@ -54,7 +54,7 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 * Amy Huang
 * Dylan Peifer
 
-### [Sign Patterns of Vector Spaces](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Sign Patterns)
+### [Sign Patterns of Vector Spaces](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Sign-Patterns)
 * Polly Yu (Leader)
 * Derek Francour
 * Jacob Zoromski
