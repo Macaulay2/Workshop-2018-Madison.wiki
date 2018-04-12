@@ -10,8 +10,6 @@
 * Eric Ramos
 
 **To Do List:**
-To do list:
-
 1. For any M2 ring R, implement a data structure for FI-matrices with coefficients in R.  Implement matrix multiplication.
 2. If R is the field of rational numbers, and M, N are FI-matrices with coefficients in R having M*N=0, compute the Hilbert series for ker N / im M.  Given any partition \lambda, compute the generating function for its multiplicities.
 3. Given a presentation matrix for an FI-module with coefficients in a field, compute a basis in degree [n].  Given an injection [n] --> [m], compute the induced map as a matrix wrt these bases.
