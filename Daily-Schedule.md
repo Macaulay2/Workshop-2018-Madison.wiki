@@ -126,6 +126,6 @@ All events other than the colloquium and barbecue will take place on the 9th flo
 
 * April 16th (Lightning talks)
 
-* Panel On Jobs
+* April 17th (Panel On Jobs)
      + Panelists: Christine Berkesch Zamaere, Rachel Davis, and Dave Swinarski
      + Description: This panel will be an opportunity for grads and others to ask questions about different types of jobs, including postdocs and academic jobs with various different balances between research and teaching.
