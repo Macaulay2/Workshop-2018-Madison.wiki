@@ -9,7 +9,6 @@
 **Project Group:**
 * Steven Sam (Leader)
 * Michael Brown
-* Moisés Herradón Cueto
 * Bobby Laudone
 * Mike Perlman
 * Claudiu Raicu
