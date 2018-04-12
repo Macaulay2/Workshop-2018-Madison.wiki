@@ -9,6 +9,23 @@
 * Peter Patzt
 * Eric Ramos
 
+**To Do List:**
+To do list:
+
+1. For any M2 ring R, implement a data structure for FI-matrices with coefficients in R.  Implement matrix multiplication.
+2. If R is the field of rational numbers, and M, N are FI-matrices with coefficients in R having M*N=0, compute the Hilbert series for ker N / im M.  Given any partition \lambda, compute the generating function for its multiplicities.
+3. Given a presentation matrix for an FI-module with coefficients in a field, compute a basis in degree [n].  Given an injection [n] --> [m], compute the induced map as a matrix wrt these bases.
+4. Given an FI-matrix with coefficients in R, find generators for its kernel.  Iterate to construct free resolutions.
+5. Use the resolutions to compute hom and ext between FI-modules
+
+The algorithm I have in mind for 2 comes from http://www.math.wisc.edu/~jwgordon/isub.pdf This document also explains what an FI-matrix is, and how it gives a map between free FI-modules.  It also has some background on representation stability.
+
+For 3, it is important to save any basis that has already been computed.
+
+For 4, we can use bounds due to E. Ramos to reduce the computation to finitely many degrees.
+
+Given 3 + 4, we get 5 easily.
+
 **References:**
 1. Thomas Church and Jordan S. Ellenberg, Homology of FI-modules, Geom. Topol. 21 (2017), no. 4, 2373–2418. MR3654111 [doi:10.2140/gt.2017.21.2373](https://projecteuclid.org/euclid.gt/1508437644).
 
