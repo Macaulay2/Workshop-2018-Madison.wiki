@@ -38,7 +38,7 @@ Welcome to the projects page. Below is a rough division of topics for the worksh
 * Ayah Almousa
 * Juliette Bruce
 * David Eisenbud
-* Mike Looper
+* Mike Loper
 * Mahrud Sayrafi
 
 ### [Algebraic Kakeya Problems](https://github.com/Macaulay2/Workshop-2018-Madison/wiki/Algebraic-Kakeya-Problems)
