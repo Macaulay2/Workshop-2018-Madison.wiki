@@ -8,7 +8,7 @@ More specific projects might include:
 3.  Computing minimal generators for the multigraded regularity of a module appears to be a difficult problem. However, for use in virtual resolutions, it is helpful some elements in the multigraded regularity.  One might thus write code that computes minimal generators for the semigroup of degrees where the Hilbert polynomial equals Hilbert function, as this works in many examples (e.g. punctual schemes).
 5.  Implement Algorithm 4.4 from the referenced paper.
 6.  Automate Theorem 5.1 from the referenced paper.
-
+7.  Produce random examples of curves of given bi-degree and genus.  (These families form a natural testing ground for questions about virtual depth, etc.)
 
 
 **Project Group:**
