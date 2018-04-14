@@ -34,7 +34,7 @@
 * Eric Ramos
 * Steven Sam
 * Joao Santos
-* Mahrud Sayrafi (@mahrud)
+* Mahrud Sayrafi [(mahrud)](https://github.com/mahrud)
 * Lily Silverstein
 * Joseph Skelton
 * Greg Smith
