@@ -136,6 +136,16 @@ All events other than the colloquium and barbecue will take place on the 9th flo
      + Abstract: Free resolutions have been a key part of using homological algebra to compute and characterize geometric invariants over projective space. Over more general smooth toric varieties, this is not the case. We will discuss the another family of complexes, called virtual resolutions, which appear to play the role of free resolutions in this setting. This is joint work with Daniel Erman and Gregory G. Smith. 
 
 * April 16th (Lightning talks)
+     + 9:00 - Dane
+     + 9:06 - Aida
+     + 9:12 - Ayah
+     + 9:18 - Justin Chen
+     + 9:24 - Thomas
+     + 9:30 - Dylan
+     + 9:36 - Amy
+     + 9:42 - Joseph/Jonathan
+
+9:48 - Michael Perlman
 
 * April 17th (Panel On Jobs)
      + Panelists: Christine Berkesch Zamaere, Rachel Davis, and Dave Swinarski
