@@ -119,6 +119,16 @@ All events other than the colloquium and barbecue will take place on the 9th flo
 
 
 * April 15th (Lightning talks)
+     + 9:00 - Matthew
+     + 9:06 - Brandon
+     + 9:12 - Dan Corey
+     + 9:18 - Megan
+     + 9:24 - Wanlin
+     + 9:30 - Joao
+     + 9:36 - Bobby
+     + 9:42 - Polly
+     + 9:48 - Juliette
+     + 9:54 - Mike
 
 * April 15th (Colloquium)
      + Speaker: Christine Berkesch Zamaere
