@@ -4,7 +4,7 @@
 * Christine Berkesch Zamaere
 * Louis Brown
 * Michael Brown
-* Juliette Bruce
+* [Juliette Bruce](https://juliettebruce.github.io)
 * Justin Chen
 * Wendy Cheng
 * Dan Corey
