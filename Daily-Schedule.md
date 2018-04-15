@@ -50,7 +50,7 @@ All events other than the colloquium and barbecue will take place on the 9th flo
         <td rowspan="4">Lunch</td>
         <td rowspan="4">Lunch</td>
         <td rowspan="4">Lunch</td>
-        <td rowspan="4">Lunch</td>
+        <td rowspan="3">Lunch</td>
       </tr>
       <tr>
       	<td>12:30-1:00</td>
@@ -60,16 +60,17 @@ All events other than the colloquium and barbecue will take place on the 9th flo
       </tr>
       <tr>
       	<td>1:30-2:00</td>
+        <td rowspan="2">Project Recaps</td>
       </tr>
       <tr class="text-center">
       	<td>2:00-2:30</td>
         <td rowspan="4">Projects</td>
         <td rowspan="4" class="text-center">Projects</td>
         <td rowspan="3">Projects</td>
-        <td rowspan="5">Projects</td>
       </tr>
       <tr>
       	<td>2:30-3:00</td>
+        <td rowspan="4">Projects</td>
       </tr>
       <tr>
       	<td>3:00-3:30</td>
