@@ -49,7 +49,7 @@ All events other than the colloquium and barbecue will take place on the 9th flo
       	<td>12:00-12:30</td>
         <td rowspan="4">Lunch</td>
         <td rowspan="4">Lunch</td>
-        <td rowspan="4">Lunch</td>
+        <td rowspan="4">Lunch / WIMAW Lunch</td>
         <td rowspan="3">Lunch</td>
       </tr>
       <tr>
